@@ -15,4 +15,6 @@ public class Product extends BaseModel{
 
     private Category category;
 
+    private double primeSaleDiscount;
+
 }
